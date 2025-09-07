@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Calculadora Científica</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <main class="app">
+    <header class="topbar">
+      <h1>Calculadora Científica</h1>
+      <div class="mode-toggle" id="modeToggle" aria-label="Cambiar Grados/Radianes" title="Cambiar Grados/Radianes">
+        <span id="modeLabel">DEG</span>
+        <div class="switch"><i></i></div>
+      </div>
+    </header>
+
+    <section class="display" aria-live="polite" aria-atomic="true">
+      <div class="history" id="history"></div>
+      <div class="current" id="current">0</div>
+    </section>
+
+    <section class="pad" id="pad" aria-label="Teclado de la calculadora">
+      <!-- Fila funciones de memoria y edición -->
+      <button data-act="mc" class="ghost">MC</button>
+      <button data-act="mr" class="ghost">MR</button>
+      <button data-act="mplus" class="ghost">M+</button>
+      <button data-act="mminus" class="ghost">M−</button>
+      <button data-act="clear">C</button>
+      <button data-act="allclear" class="danger">AC</button>
+
+      <!-- Fila funciones científicas 1 -->
+      <button data-insert="(">(</button>
+      <button data-insert=")">)</button>
+      <button data-fn="pow">xʸ</button>
+      <button data-insert="^" class="ghost">^</button>
+      <button data-fn="sqrt">√</button>
+      <button data-fn="cbrt">∛</button>
+
+      <!-- Fila funciones científicas 2 -->
+      <button data-fn="sin">sin</button>
+      <button data-fn="cos">cos</button>
+      <button data-fn="tan">tan</button>
+      <button data-fn="asin">asin</button>
+      <button data-fn="acos">acos</button>
+      <button data-fn="atan">atan</button>
+
+      <!-- Fila funciones científicas 3 -->
+      <button data-fn="sinh">sinh</button>
+      <button data-fn="cosh">cosh</button>
+      <button data-fn="tanh">tanh</button>
+      <button data-fn="ln">ln</button>
+      <button data-fn="log">log</button>
+      <button data-fn="exp">exp</button>
+
+      <!-- Fila constantes y edición -->
+      <button data-insert="π">π</button>
+      <button data-insert="e">e</button>
+      <button data-act="ans" class="ghost">Ans</button>
+      <button data-insert="%" class="ghost">%</button>
+      <button data-insert="!">x!</button>
+      <button data-act="backspace">←</button>
+
+      <!-- Números y operadores -->
+      <button data-insert="7">7</button>
+      <button data-insert="8">8</button>
+      <button data-insert="9">9</button>
+      <button data-insert="/" class="op">÷</button>
+      <button data-fn="abs" class="ghost">abs</button>
+      <button data-fn="root" class="ghost">ⁿ√x</button>
+
+      <button data-insert="4">4</button>
+      <button data-insert="5">5</button>
+      <button data-insert="6">6</button>
+      <button data-insert="*" class="op">×</button>
+      <button data-insert="," class="ghost">,</button>
+      <button data-act="swapSign" class="ghost">±</button>
+
+      <button data-insert="1">1</button>
+      <button data-insert="2">2</button>
+      <button data-insert="3">3</button>
+      <button data-insert="-" class="op">−</button>
+      <button data-act="ee" class="ghost">EE</button>
+      <button data-act="clearEntry" class="ghost">CE</button>
+
+      <button data-insert="0" class="zero">0</button>
+      <button data-insert=".">.</button>
+      <button data-insert="+" class="op">+</button>
+      <button data-act="equals" class="equals">=</button>
+    </section>
+
+    <footer class="footer">
+      <span>Modo: <strong id="modeFoot">Grados</strong> • Memoria: <strong id="memFoot">0</strong></span>
+    </footer>
+  </main>
+   </div> <!-- cierre del contenedor de la calculadora -->
+
+  <script src="app.js"></script>
+
+    <!-- Redes Sociales del Creador -->
+  <div class="social-fixed">
+    <a href="https://www.facebook.com/profile.php?id=61579931453440" target="_blank" aria-label="Facebook">
+      <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/facebook.svg" alt="Facebook">
+    </a>
+    <a href="https://www.instagram.com/ochoa_2007_/" target="_blank" aria-label="Instagram">
+      <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/instagram.svg" alt="Instagram">
+    </a>
+  </div>
+
+</body>
+</html>
